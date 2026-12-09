@@ -1,6 +1,6 @@
 # Hello, I'm Myles
 
-**IT student at the University of West Georgia** building toward a career in **network engineering, network security and systems administration**.
+**IT student at the University of West Georgia** building toward a career in **networking and systems administration**.
 
 I learn by building: I set up virtual networks, break and fix them, and document everything, from subnet plans and switch configs to IDS rules and security policies.
 
