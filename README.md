@@ -1,9 +1,20 @@
 # Hello, I'm Myles
 
-## About Me
-I am an Computing stuident with a profound interest in technology and a dedication to solving complex problems. 
+**IT student at the University of West Georgia** building toward a career in **network engineering, network security and systems administration**.
 
-My journey in information technology has led me to develop a passion for end user support, and I am now eager to transition into this field, specifically aiming to become a help desk support analyst.
+I learn by building: I set up virtual networks, break and fix them, and document everything, from subnet plans and switch configs to IDS rules and security policies.
+
+- B.S. in Computing, University of West Georgia (expected 2028)
+- **Targeting:** Network Administrator · Network Engineer · Network Security Engineer · IT Systems Administrator
+
+## Featured projects
+
+### [Networking Labs]()
+**Hands-on networking and network automation projects focused on designing, configuring, securing, and troubleshooting network infrastructure in virtual lab environments. These projects explore subnetting, IP addressing, VLANs, routing, switching, network security, and automation using scripting and network automation tools. Each lab includes configuration files, network diagrams, troubleshooting documentation, and practical demonstrations of network management and automation.**
+
+
+### [System Administration Labs]()
+**Hands-on system administration projects covering both Linux and Windows environments. These labs focus on Linux server administration, Windows Server configuration, Active Directory, user and group management, Group Policy, permissions, DNS, DHCP, and system security. Projects demonstrate practical experience managing users, configuring services, maintaining systems, implementing access controls, and troubleshooting common infrastructure issues.**
 
 
 ## Connect With Me
