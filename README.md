@@ -11,11 +11,6 @@
 ### [Networking]()
 **Hands-on networking and network automation projects focused on designing, configuring, securing, and troubleshooting network infrastructure in virtual lab environments. These projects explore subnetting, IP addressing, VLANs, routing, switching, network security, and automation using scripting and network automation tools. Each lab includes configuration files, network diagrams, troubleshooting documentation, and practical demonstrations of network management and automation.**
 
-
-### [System Administration]()
-**Hands-on system administration projects covering both Linux and Windows environments. These labs focus on Linux server administration, Windows Server configuration, Active Directory, user and group management, Group Policy, permissions, DNS, DHCP, and system security. Projects demonstrate practical experience managing users, configuring services, maintaining systems, implementing access controls, and troubleshooting common infrastructure issues.**
-
-
 ## Connect With Me
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mmaxie/)
