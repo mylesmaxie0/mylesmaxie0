@@ -2,8 +2,6 @@
 
 **IT student at the University of West Georgia** building toward a career in **networking and systems administration**.
 
-I learn by building: I set up virtual networks, break and fix them, and document everything, from subnet plans and switch configs to IDS rules and security policies.
-
 - B.S. in Computing, University of West Georgia (expected 2028)
 - **Certifications:** CompTIA Security+ · CompTIA Network+ · CCNA (Expected Feb. 2028)
 - **Targeting:** Network Administrator · IT Systems Administrator · Help Desk Analyst
