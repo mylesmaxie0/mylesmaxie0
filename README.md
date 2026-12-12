@@ -4,7 +4,7 @@
 
 - **Education:** B.S. in Computing, University of West Georgia (Expected 2028)
 - **Certifications:** CompTIA Security+ · CompTIA Network+ · CCNA (Expected February 2028)
-- **Targeting:** IT Support Internships · Network Engineering Internships
+- **Targeting:** IT Support Internships · Network Engineering Internships · Network Operations
 
 ---
 
