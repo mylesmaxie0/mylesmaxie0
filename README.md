@@ -1,10 +1,10 @@
 # Hello, I'm Myles
 
-**IT student at the University of West Georgia** building toward a career in **networking and systems administration**.
+**IT student at the University of West Georgia** building toward a career in **network engineering**.
 
 - B.S. in Computing, University of West Georgia (expected 2028)
 - **Certifications:** CompTIA Security+ · CompTIA Network+ · CCNA (Expected Feb. 2028)
-- **Targeting:** Network Administrator · IT Systems Administrator · Help Desk Analyst
+- **Targeting:** Network Administrator · Help Desk Analyst · Junior Network Engineer
 
 ## Featured projects
 
