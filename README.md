@@ -10,7 +10,7 @@
 
 ## Featured Projects
 
-[**Active Directory Lab Environment**]()
+[**Active Directory Lab Environment**](https://github.com/mylesmaxie0/Active-Directory-Home-Lab/blob/main/README.md)
 
 A simulated enterprise Windows environment focused on centralized user management, domain administration, authentication, and security policy enforcement using Windows Server and Active Directory.
 
