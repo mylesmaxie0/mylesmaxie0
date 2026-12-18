@@ -2,8 +2,6 @@
 
 **Computing Student at the University of West Georgia** building toward a career in **Information Technology**.
 
-- **Education:** B.S. in Computing, University of West Georgia (Expected 2028)
-- **Certifications:** CompTIA Security+ · CompTIA Network+ · CCNA (Expected February 2028)
 - **Targeting:** Information Technology Internships
 
 ---
