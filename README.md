@@ -17,17 +17,9 @@ Computing student at the **University of West Georgia** focused on building prac
 
 ## Featured Projects
 
-[**Active Directory Lab Environment**](https://github.com/mylesmaxie0/Active-Directory-Home-Lab/blob/main/README.md)
-
-A simulated enterprise Windows environment focused on centralized user management, domain administration, authentication, and security policy enforcement using Windows Server and Active Directory.
-
 [**Azure VM & Network Build**]()
 
 A cloud infrastructure project focused on deploying and securing virtual machines, configuring virtual networks, managing network access, and implementing role-based permissions in Microsoft Azure.
-
-[**Onboarding Automation Script**]()
-
-A PowerShell automation project designed to simplify IT onboarding by automating Active Directory account creation, group membership assignments, and user access provisioning.
 
 [**Linux Server Hardening & Automated Backup Pipeline**]()
 
