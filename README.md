@@ -1,8 +1,18 @@
 # Hello, I'm Myles
 
-**Computing Student at the University of West Georgia** building toward a career in **Information Technology**.
+## About Me
 
-- **Targeting:** Information Technology Internships
+Computing student at the **University of West Georgia** focused on building practical skills in **IT support, systems administration, and network administration**.
+
+I learn by building virtual lab environments, configuring networks and servers, troubleshooting issues, and documenting my work. My goal is to develop the technical skills needed to support, maintain, and secure IT infrastructure.
+
+- 🎓 **B.S. in Computing** — University of West Georgia (Expected 2028)
+- **Certifications:** CompTIA Security+ and Network+
+- **Currently Studying:** Cisco CCNA (Target Exam: March 2027)
+- **Career Goal:** Summer 2027 internship in IT support, systems administration, or network administration
+- **Location:** Atlanta, Georgia
+
+---
 
 ---
 
