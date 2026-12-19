@@ -9,7 +9,7 @@ I learn by building virtual lab environments, configuring networks and servers, 
 - 🎓 **B.S. in Computing** — University of West Georgia (Expected 2028)
 - **Certifications:** CompTIA Security+ and Network+
 - **Currently Studying:** Cisco CCNA (Target Exam: March 2027)
-- **Career Goal:** Summer 2027 internship in IT support, systems administration, or network administration
+- **Career Goal:** Summer 2027 internship in IT Support, Network Administration and Network Engineering
 - **Location:** Atlanta, Georgia
 
 ---
@@ -38,7 +38,7 @@ A Linux administration project focused on server security, access control, firew
 
 ## Skills
 
-| Area | Skills & tools |
+| Area | Skills & Tools |
 |---|---|
 | **Systems** | Linux (Ubuntu Server), Windows Server, Active Directory, Group Policy |
 | **Networking** | TCP/IP, Routing & Switching, VLANs, Routing Protocols (BGP, OSPF, EIGRP) DHCP, DNS, NAT, IPv4, IPv6 |
