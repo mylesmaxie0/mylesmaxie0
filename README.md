@@ -2,9 +2,8 @@
 
 ## About Me
 
-Computing student at the **University of West Georgia** focused on building practical skills in **IT support and network administration**.
+Computing student at the **University of West Georgia** focused on building practical skills in **Information Technology**.
 
-I learn by building virtual lab environments, configuring networks and servers, troubleshooting issues, and documenting my work. My goal is to develop the technical skills needed to support, maintain, and secure IT infrastructure.
 
 - 🎓 **B.S. in Computing** — University of West Georgia (Expected 2028)
 - **Certifications:** CompTIA Security+ and Network+
