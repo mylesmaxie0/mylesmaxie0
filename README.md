@@ -36,6 +36,19 @@ A Linux administration project focused on server security, access control, firew
 
 ---
 
+## Skills
+
+| Area | Skills & tools |
+|---|---|
+| **Systems** | Linux (Ubuntu Server), Windows Server, Active Directory, Group Policy |
+| **Networking** | TCP/IP, Routing & Switching, VLANs, Routing Protocols (BGP, OSPF, EIGRP) DHCP, DNS, NAT, IPv4, IPv6 |
+| **Automation & Scripting** | Ansible (Network Automation), PowerShell, Python (Netmiko), Git |
+| **Identity & Security** |  MFA, Conditional Access, RBAC, Least Privilege |
+| **Virtualization** | Virtual Machines (Proxmox, VirtualBox), Cisco Modeling Labs |
+| **Tools** | Wireshark, puTTy |
+
+
+
 
 ## Connect With Me
 
