@@ -35,7 +35,7 @@ A Linux administration project focused on server security, access control, firew
 | **Networking & Infrastructure** | TCP/IP, Routing & Switching, Spanning Tree Protocol (STP), VLANs, Routing Protocols (BGP, OSPF, EIGRP) DHCP, DNS, NAT, IPv4, IPv6 |
 | **Automation & Scripting** | Python for Networking, Ansible, Bash Scripting |
 | **Network Security & Cybersecurity:** | Firewalls (Cisco ASA, pfSense), Intrusion Detection & Prevention (IDS/IPS) |
-| **Virtualization:** | Virtual Machines (Proxmox, VirtualBox), Cisco Modeling Labs |
+| **Virtualization** | Virtual Machines (Proxmox, VirtualBox), Cisco Modeling Labs |
 | **Tools** | Wireshark, puTTy |
 
 
