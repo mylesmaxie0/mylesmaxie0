@@ -2,7 +2,7 @@
 
 ## About Me
 
-Computing student at the **University of West Georgia** focused on building a career in Network Engineering*.
+Computing student at the **University of West Georgia** focused on building a career in Network Engineering.
 
 
 - 🎓 **B.S. in Computing** — University of West Georgia (Expected 2028)
