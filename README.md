@@ -13,8 +13,6 @@ Computing student at the **University of West Georgia** focused on building a ca
 
 ---
 
----
-
 ## Featured Projects
 
 [**Azure VM & Network Build**]()
