@@ -23,6 +23,17 @@
 
 `Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
+### 🌐 [Network Traffic Monitoring & Analysis Lab]()
+
+*Built a simulated enterprise network monitoring environment to analyze network traffic, collect NetFlow statistics, monitor bandwidth utilization, and troubleshoot network connectivity using Cisco Modeling Labs, Wireshark, and Linux-based monitoring tools.*
+- Configured **Cisco NetFlow** on virtual routers to export network traffic statistics, including source and destination IP addresses, protocols, packet counts, and bandwidth utilization
+- Deployed an **Ubuntu Linux monitoring server** with nfdump and nfcapd to collect, store, and analyze NetFlow records
+- Used **Wireshark** to capture and inspect network packets, analyze TCP/UDP traffic, investigate DNS requests, and troubleshoot connectivity issues
+- Analyzed **network traffic patterns and top talkers** to identify high-bandwidth devices, monitor protocol usage, and investigate unusual network activity
+- Simulated network disruptions and access-control scenarios to evaluate traffic behavior and troubleshoot routing and connectivity problems
+
+`Cisco Modeling Labs` `NetFlow` `Wireshark`  `Ubuntu Linux` `Network Monitoring` `Packet Analysis` `Network Troubleshooting`
+
 
 ---
 
