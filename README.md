@@ -12,13 +12,7 @@
 
 ## Featured Projects
 
-[**Azure VM & Network Build**]()
 
-A cloud infrastructure project focused on deploying and securing virtual machines, configuring virtual networks, managing network access, and implementing role-based permissions in Microsoft Azure.
-
-[**Linux Server Hardening & Automated Backup Pipeline**]()
-
-A Linux administration project focused on server security, access control, firewall configuration, intrusion prevention, and automated backup and recovery using Ubuntu, Bash, rsync, and cron.
 
 ---
 
