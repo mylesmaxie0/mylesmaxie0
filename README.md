@@ -34,6 +34,17 @@
 
 `Cisco Modeling Labs` `NetFlow` `Wireshark`  `Ubuntu Linux` `Network Monitoring` `Packet Analysis` `Network Troubleshooting`
 
+### 🔐 [Enterprise Firewall & VPN Security Lab – pfSense & EVE-NG]()
+
+*Designed and deployed a virtual enterprise network security environment using pfSense and EVE-NG to implement firewall policies, network segmentation, access control, and secure VPN connectivity.*
+- Designed and deployed a **virtual enterprise network topology** in EVE-NG using pfSense firewalls, virtual switches, and end devices
+- Configured **firewall policies, ACLs, and NAT** to control network traffic, restrict unauthorized access, and enforce security policies
+- Implemented **VLAN-based network segmentation** to isolate user, server, guest, and management networks
+- Established **site-to-site IPsec VPN and remote-access OpenVPN tunnels** to securely connect branch offices and remote employees
+- Performed **security testing and troubleshooting** using connectivity tests, firewall logs, and packet captures to validate network security and VPN connectivity
+
+`pfSense` `EVE-NG` `Firewall Security` `IPsec VPN` `VLANs` `Network Segmentation` `ACLs` `NAT` `Wireshark` `Kali Linux` 
+
 
 ---
 
