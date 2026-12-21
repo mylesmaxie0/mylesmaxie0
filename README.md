@@ -19,6 +19,7 @@
 - Developed Ansible playbooks to automate device configurations, VLANs, interfaces, and routing protocols
 - Created Python automation scripts using Netmiko to collect device information, execute show commands, and back up configurations
 - Implemented automated network verification to monitor interface status, validate routing, and identify configuration issues
+- Used Git for version control to track configuration changes, maintain configuration history, and manage automation scripts
 
 `Cisco Modeling Labs` `Python` `Ansible` `Netmiko` `DHC` `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
