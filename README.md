@@ -23,7 +23,7 @@
 
 `Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
-### 🌐 [Network Traffic Monitoring & Analysis Lab]()
+### 🌐 [Network Traffic Monitoring & Analysis]()
 
 *Built a simulated enterprise network monitoring environment to analyze network traffic, collect NetFlow statistics, monitor bandwidth utilization, and troubleshoot network connectivity using Cisco Modeling Labs, Wireshark, and Linux-based monitoring tools.*
 - Configured **Cisco NetFlow** on virtual routers to export network traffic statistics, including source and destination IP addresses, protocols, packet counts, and bandwidth utilization
@@ -34,7 +34,7 @@
 
 `Cisco Modeling Labs` `NetFlow` `Wireshark`  `Ubuntu Linux` `Network Monitoring` `Packet Analysis` `Network Troubleshooting`
 
-### 🔐 [Enterprise Firewall & VPN Security Lab – pfSense & EVE-NG]()
+### 🔐 [Enterprise Firewall & VPN Security]()
 
 *Designed and deployed a virtual enterprise network security environment using pfSense and EVE-NG to implement firewall policies, network segmentation, access control, and secure VPN connectivity.*
 - Designed and deployed a **virtual enterprise network topology** in EVE-NG using pfSense firewalls, virtual switches, and end devices
