@@ -2,9 +2,6 @@
 
 ## About Me
 
-Computing student at the **University of West Georgia** focused on building a career in Networking.
-
-
 - **B.S. in Computing** — University of West Georgia (Expected 2028)
 - **Certifications:** CompTIA Security+ and Network+
 - **Currently Studying:** Cisco CCNA (Target Exam: March 2027)
