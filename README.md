@@ -21,7 +21,7 @@
 - Implemented automated network verification to monitor interface status, validate routing, and identify configuration issues.
 - Used Git for version control to track configuration changes, maintain configuration history, and manage automation scripts.
 
-`Cisco Modeling Labs` `Python` `Ansible` `Netmiko` `DHC` `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
+`Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
 
 ---
