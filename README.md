@@ -23,29 +23,6 @@
 
 `Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
-### 🌐 [Network Traffic Monitoring & Analysis]()
-
-*Built a simulated enterprise network monitoring environment to analyze network traffic, collect NetFlow statistics, monitor bandwidth utilization, and troubleshoot network connectivity using Cisco Modeling Labs, Wireshark, and Linux-based monitoring tools.*
-- Configured **Cisco NetFlow** on virtual routers to export network traffic statistics, including source and destination IP addresses, protocols, packet counts, and bandwidth utilization
-- Deployed an **Ubuntu Linux monitoring server** with nfdump and nfcapd to collect, store, and analyze NetFlow records
-- Used **Wireshark** to capture and inspect network packets, analyze TCP/UDP traffic, investigate DNS requests, and troubleshoot connectivity issues
-- Analyzed **network traffic patterns and top talkers** to identify high-bandwidth devices, monitor protocol usage, and investigate unusual network activity
-- Simulated network disruptions and access-control scenarios to evaluate traffic behavior and troubleshoot routing and connectivity problems
-
-`Cisco Modeling Labs` `NetFlow` `Wireshark`  `Ubuntu Linux` `Network Monitoring` `Packet Analysis` `Network Troubleshooting`
-
-### 🔐 [Enterprise Firewall & VPN Security]()
-
-*Designed and deployed a virtual enterprise network security environment using pfSense and EVE-NG to implement firewall policies, network segmentation, access control, and secure VPN connectivity.*
-- Designed and deployed a **virtual enterprise network topology** in EVE-NG using pfSense firewalls, virtual switches, and end devices
-- Configured **firewall policies, ACLs, and NAT** to control network traffic, restrict unauthorized access, and enforce security policies
-- Implemented **VLAN-based network segmentation** to isolate user, server, guest, and management networks
-- Established **site-to-site IPsec VPN and remote-access OpenVPN tunnels** to securely connect branch offices and remote employees
-- Performed **security testing and troubleshooting** using connectivity tests, firewall logs, and packet captures to validate network security and VPN connectivity
-
-`pfSense` `EVE-NG` `Firewall Security` `IPsec VPN` `VLANs` `Network Segmentation` `ACLs` `NAT` `Wireshark` `Kali Linux` 
-
-
 ---
 
 ## Skills
