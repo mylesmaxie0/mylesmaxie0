@@ -12,7 +12,7 @@
 
 ## Featured Projects
 
-### 🛜 [Cisco Network Automation with Python & Ansible]()
+### [Cisco Network Automation Lab with Python & Ansible]()
 *Built a virtual enterprise network environment to automate Cisco device configurations, streamline network operations, and validate network connectivity using Python and Ansible.*
 - Designed and deployed a Cisco enterprise network topology with virtual routers and switches using Cisco Modeling Labs.
 - Configured SSH management access to enable secure communication between the automation server and network devices.
