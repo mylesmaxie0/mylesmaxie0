@@ -12,14 +12,19 @@
 
 ## Featured Projects
 
-### [Cisco Network Automation & Infrastructure as Code ]()
-*Built a virtual enterprise network environment to automate Cisco device configurations, streamline network operations, and validate network connectivity using Python and Ansible.*
-- Designed and deployed a Cisco enterprise network topology with virtual routers and switches using Cisco Modeling Labs.
-- Configured SSH management access to enable secure communication between the automation server and network devices.
-- Developed Ansible playbooks to automate device configurations, VLANs, interfaces, and routing protocols.
-- Created Python automation scripts using Netmiko to collect device information, execute show commands, and back up configurations.
-- Implemented automated network verification to monitor interface status, validate routing, and identify configuration issues.
-- Used Git for version control to track configuration changes, maintain configuration history, and manage automation scripts.
+### [Cisco Network Automation & Infrastructure as Code]()
+
+*Built a virtual enterprise network environment using Cisco Modeling Labs (CML), Python, and Ansible to automate network device configuration, standardize infrastructure management, and validate network operations.*
+
+- Designed and deployed a multi-switch enterprise network topology with distribution and access layers using Cisco Modeling Labs.
+- Established a dedicated management network using VLAN 99 and assigned management IP addresses to Cisco switches and the Ubuntu automation server.
+- Configured secure SSH access, local authentication, hostnames, and management interfaces to prepare network devices for centralized automation.
+- Developed Ansible playbooks to automate Cisco device configurations, VLAN provisioning, interface settings, and network management.
+- Created Python automation scripts using Netmiko to connect to network devices, execute operational commands, retrieve device information, and back up configurations.
+- Implemented network validation checks to verify device connectivity, interface status, VLAN assignments, and configuration consistency.
+- Used Git for version control to track configuration changes, maintain revision history, and manage automation scripts and infrastructure files.
+
+**Technologies:** Cisco Modeling Labs (CML), Cisco IOS, Ubuntu Linux, Python, Ansible, Netmiko, SSH, Git
 
 `Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
