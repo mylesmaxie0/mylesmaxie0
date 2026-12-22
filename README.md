@@ -5,7 +5,7 @@
 - **B.S. in Computing** — University of West Georgia (Expected 2028)
 - **Certifications:** CompTIA Security+ and Network+
 - **Currently Studying:** Cisco CCNA (Target Exam: March 2027)
-- **Currently Pursuing:** Summer 2027 internship in IT Support, Network Administration and Network Engineering
+- **Currently Pursuing:** Summer 2027 internship in Network Analyst, Network Administration and Network Engineering
 - **Location:** Atlanta, Georgia
 
 ---
