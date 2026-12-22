@@ -14,17 +14,12 @@
 
 ### [Cisco Network Automation & Infrastructure as Code]()
 
-*Built a virtual enterprise network environment using Cisco Modeling Labs (CML), Python, and Ansible to automate network device configuration, standardize infrastructure management, and validate network operations.*
+*Built a virtual enterprise network environment using Cisco Modeling Labs (CML), Python, and Ansible to automate network configurations and streamline infrastructure management.*
 
-- Designed and deployed a multi-switch enterprise network topology with distribution and access layers using Cisco Modeling Labs.
-- Established a dedicated management network using VLAN 99 and assigned management IP addresses to Cisco switches and the Ubuntu automation server.
-- Configured secure SSH access, local authentication, hostnames, and management interfaces to prepare network devices for centralized automation.
-- Developed Ansible playbooks to automate Cisco device configurations, VLAN provisioning, interface settings, and network management.
-- Created Python automation scripts using Netmiko to connect to network devices, execute operational commands, retrieve device information, and back up configurations.
-- Implemented network validation checks to verify device connectivity, interface status, VLAN assignments, and configuration consistency.
-- Used Git for version control to track configuration changes, maintain revision history, and manage automation scripts and infrastructure files.
-
-**Technologies:** Cisco Modeling Labs (CML), Cisco IOS, Ubuntu Linux, Python, Ansible, Netmiko, SSH, Git
+- Designed and deployed a multi-layer enterprise network topology using Cisco routers and switches in Cisco Modeling Labs.
+- Established a dedicated management network with VLAN 99, static management IP addressing, and SSH access to enable secure centralized device management.
+- Developed Ansible playbooks and Python scripts using Netmiko to automate device configurations, execute operational commands, and back up network configurations.
+- Implemented network validation and Git version control to verify connectivity, monitor configuration consistency, and track infrastructure changes.
 
 `Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
