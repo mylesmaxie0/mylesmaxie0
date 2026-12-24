@@ -34,6 +34,17 @@
 
 `Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
 
+### [Active Directory & Windows Server Infrastructure]()
+
+*Built a centralized Windows Server domain environment to manage user authentication, network services, and workstation administration while establishing consistent access controls across a simulated enterprise organization.*
+
+- Deployed Windows Server and configured Active Directory Domain Services (AD DS) to establish centralized authentication and domain-based resource management.
+- Created organizational units, domain user accounts, and security groups to organize users and manage departmental access permissions.
+- Configured DNS, DHCP, and Group Policy Objects (GPOs) to automate network configuration, enforce workstation policies, and standardize domain management.
+- Joined Windows client machines to the domain and validated authentication, DNS resolution, DHCP address assignments, shared resource permissions, and Group Policy application.
+
+`Windows Server` `Active Directory` `AD DS` `DNS` `DHCP` `Group Policy` `PowerShell` `Windows 11` 
+
 ---
 
 ## Skills
