@@ -23,17 +23,6 @@
 
 `Cisco Packet Tracer` `Cisco IOS` `VLANs` `802.1Q` `Inter-VLAN Routing` `DHCP` `TCP/IP` `Subnetting` `Routing & Switching`
 
-### [Cisco Network Automation & Infrastructure as Code]()
-
-*Built a virtual enterprise network environment using Cisco Modeling Labs (CML), Python, and Ansible to automate network configurations and streamline infrastructure management.*
-
-- Designed and deployed a multi-layer enterprise network topology using Cisco routers and switches in Cisco Modeling Labs.
-- Established a dedicated management network with VLAN 99, static management IP addressing, and SSH access to enable secure centralized device management.
-- Developed Ansible playbooks and Python scripts using Netmiko to automate device configurations, execute operational commands, and back up network configurations.
-- Implemented network validation and Git version control to verify connectivity, monitor configuration consistency, and track infrastructure changes.
-
-`Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
-
 ### [Active Directory & Windows Server Infrastructure]()
 
 *Built a centralized Windows Server domain environment to manage user authentication, network services, and workstation administration while establishing consistent access controls across a simulated enterprise organization.*
@@ -44,6 +33,28 @@
 - Joined Windows client machines to the domain and validated authentication, DNS resolution, DHCP address assignments, shared resource permissions, and Group Policy application.
 
 `Windows Server` `Active Directory` `AD DS` `DNS` `DHCP` `Group Policy` `PowerShell` `Windows 11` 
+
+### [Cisco Network Automation & Infrastructure as Code]()
+
+*Built a virtual enterprise network environment using Cisco Modeling Labs (CML), Python, and Ansible to automate network configurations and streamline infrastructure management.*
+
+- Designed and deployed a multi-layer enterprise network topology using Cisco routers and switches in Cisco Modeling Labs.
+- Established a dedicated management network using VLAN 99, static management IP addressing, and SSH access to enable secure centralized device management.
+- Developed Ansible playbooks and Python scripts using Netmiko to automate device configurations, execute operational commands, and back up network configurations.
+- Implemented network validation and Git version control to verify connectivity, monitor configuration consistency, and track infrastructure changes.
+
+`Cisco Modeling Labs` `Python` `Ansible` `Netmiko`  `NAPALM` `Ubuntu Linux` `YAML` `Jinja2` `Git`
+
+### [Site-to-Site VPN & Secure Network Connectivity]()
+
+*Designed and deployed a simulated multi-site network environment using pfSense and IPsec VPN technology to establish secure communication between geographically separated office networks.*
+
+- Designed and configured two separate office networks with independent IP addressing schemes, network gateways, and firewall interfaces.
+- Implemented an IPsec site-to-site VPN tunnel to establish encrypted communication between remote office networks and provide secure access to authorized network resources.
+- Configured firewall policies, routing, and network access controls to manage traffic between remote subnets while restricting unauthorized connectivity.
+- Validated VPN functionality through tunnel status monitoring, connectivity testing between remote subnets, firewall log analysis, and troubleshooting of network communication issues.
+
+`pfSense` `IPsec VPN` `IKE` `Firewall Administration` `NAT` `Static Routing` `TCP/IP` `Network Security` `Wireshark`
 
 ---
 
